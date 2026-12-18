@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "plane": {
+      "command": "/absolute/path/to/plane-mcp/.venv/bin/python",
+      "args": ["-m", "tools.plane.mcp_server"],
+      "env": {"PYTHONPATH": "/absolute/path/to/plane-mcp", "PLANE_MOCK_MODE": "true"}
+    }
+  }
+}

@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.plane_mock_db.json
+plane_task_mapping.json
+LOGS/
